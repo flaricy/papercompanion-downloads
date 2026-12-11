@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="PaperCompanion 是一间桌面论文书房。在同一个窗口浏览网页、批注 PDF，再按日期或研究主题找回读过的论文。适用于 macOS 和 Windows。">
+  <meta property="og:title" content="PaperCompanion · 论文阅读书房">
+  <meta property="og:description" content="在原文写下想法，让读过的论文形成自己的研究时间轴。">
+  <meta property="og:type" content="website">
+  <title>PaperCompanion · 论文阅读书房</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="header">
+    <nav class="nav wrap" aria-label="主导航">
+      <a class="brand" href="#main" aria-label="PaperCompanion 首页">
+        <img src="assets/icon.png" alt="" width="38" height="38">
+        <span>PaperCompanion</span>
+      </a>
+      <div class="nav-links">
+        <a href="#workspace">阅读体验</a>
+        <a href="#install">安装说明</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">读过的论文，<em>随时找回来。</em></h1>
+      <p class="intro">把网页和 PDF 放进同一间书房。在原文写下想法，<br class="wide-break">按日期或主题，回到上次读过的那篇论文。</p>
+      <div class="downloads" id="download" aria-label="下载安装包">
+        <a class="platform" data-platform="macos" href="https://github.com/flaricy/papercompanion-downloads/releases/latest/download/PaperCompanion-macOS.dmg">
+          <span class="command-sign" aria-hidden="true">⌘</span>下载 macOS 版
+        </a>
+        <a class="platform" data-platform="windows" href="https://github.com/flaricy/papercompanion-downloads/releases/latest/download/PaperCompanion-Windows-x64-Setup.exe">
+          <span class="window-sign" aria-hidden="true"></span>下载 Windows 版
+        </a>
+      </div>
+    </section>
+    <section class="showcase wrap" id="workspace" aria-label="阅读体验">
+      <div class="view-bar">
+        <div class="view-options" aria-label="选择应用预览">
+          <a id="tab-history" href="#view-history" data-view="history">阅读时间轴</a>
+          <a id="tab-notes" href="#view-notes" data-view="notes">原处批注</a>
+          <a id="tab-review" href="#view-review" data-view="review">阅读回顾</a>
+        </div>
+        <span class="preview-label">应用预览</span>
+      </div>
+      <figure class="view timeline" id="view-history" aria-labelledby="tab-history">
+        <div class="picture"><picture><source media="(max-width: 600px)" srcset="assets/history-compact.webp" width="720" height="990"><img src="assets/history.webp" width="1695" height="1098" fetchpriority="high" decoding="async" alt="阅读时间轴按主题排列四篇示例论文，每篇行末显示最近阅读日期。"></picture></div>
+        <figcaption>切换「时间」和「主题」，找回某天读过的论文，也能一起翻看同一方向的阅读记录。</figcaption>
+      </figure>
+      <figure class="view notes" id="view-notes" aria-labelledby="tab-notes">
+        <div class="picture"><img src="assets/annotations.webp" width="1174" height="400" loading="lazy" decoding="async" alt="示例 PDF 中，一段横跨中英文三行的原文下方显示出与便笺关联的手绘波浪线。"></div>
+        <figcaption>在选中的文字旁留一张便笺，或用文本框把字写在纸面上。点开便笺，波浪线会带你找到它引用的原文。</figcaption>
+      </figure>
+      <figure class="view review" id="view-review" aria-labelledby="tab-review">
+        <div class="picture"><picture><source media="(max-width: 600px)" srcset="assets/review-compact.webp" width="720" height="990"><img src="assets/review.webp" width="1695" height="1095" loading="lazy" decoding="async" alt="阅读回顾把本周的示例阅读按研究方向归类，展示读过的论文、重读记录和一段阅读摘要。"></picture></div>
+        <figcaption>从一周看到一个月、半年或一年。连接 AI 后，可自动整理主题标签和阅读摘要。</figcaption>
+      </figure>
+    </section>
+    <section class="install wrap" id="install" aria-labelledby="install-title">
+      <h2 id="install-title">安装到你的电脑</h2>
+      <div class="requirements">
+        <article><h3><span class="command-sign" aria-hidden="true">⌘</span>macOS</h3><p>适用于 macOS 14.4 及以上，支持 Apple 芯片和 Intel。打开 DMG，将 PaperCompanion 拖入「应用程序」。</p></article>
+        <article><h3><span class="window-sign" aria-hidden="true"></span>Windows</h3><p>适用于 Windows x64。运行 EXE 安装程序，安装后从开始菜单打开 PaperCompanion。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>PaperCompanion</span><a href="#download">返回下载 <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
